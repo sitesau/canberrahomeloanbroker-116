@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1041,
+  "structure": "umbrella",
+  "slug": "canberrahomeloanbroker-116",
+  "project": "mortgage-broker-canberra-eligibility-5678d47ed998785754a9f585d0",
+  "parent_t1_ref": "canberrahomeloanbroker-158",
+  "node_role": "feeder",
+  "money_target": "canberrahomeloanbroker.com.au",
+  "primary_kw": "mortgage broker canberra eligibility",
+  "intended_url": "https://sitesau.github.io/canberrahomeloanbroker-116/",
+  "tier": "T2",
+  "writeback_nonce": "19e001d4aadb0b42",
+  "links": [
+    {
+      "target_url": "https://aumedia.neocities.org/mortgage-broker-canberra-before-you-start-af37f0f0a15e3ba1909d6/",
+      "anchor": "the mortgage broker canberra before you start overview",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "partial"
+    }
+  ]
+}
